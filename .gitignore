@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+cache/
+.env
+logs
+dist
+build/Release
+.eslintcache
+.yarn
+out
+venv/
+key_param.py
+rag-with-mongodb-b6718bd2b1f3.json
